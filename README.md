@@ -3,7 +3,7 @@
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/last-month/Pinference)](https://cran.r-project.org/package=Pinference)
 [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.21396718.svg)](https://doi.org/10.5281/zenodo.21396718)
 [![r-universe version](https://pglpm.r-universe.dev/Pinference/badges/version)](https://pglpm.r-universe.dev/Pinference)
-[![License: AGPL v3+](https://github.com/pglpm/prova/raw/main/docs/agpl-v3.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![License: AGPL v3+](https://github.com/pglpm/Pinference/raw/main/docs/agpl-v3.svg)](https://www.gnu.org/licenses/agpl-3.0)
 <!-- badges: end -->
 
 # Pinference: probability inference for propositional logic
