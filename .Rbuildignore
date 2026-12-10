@@ -7,3 +7,4 @@
 ^.+/__.+$
 ^cran-comments\.md$
 ^CRAN-SUBMISSION$
+^agpl-v3.svg$
